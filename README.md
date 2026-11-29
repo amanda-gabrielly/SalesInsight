@@ -8,7 +8,7 @@ Analisar uma base de vendas com **SQL Server** e transformar os resultados em um
 
 ## 📊 Dashboard
 
-![Dashboard SalesInsight](dashboard.png)
+![Dashboard SalesInsight](Dashboard.png)
 
 ## 🛠️ Tecnologias utilizadas
 
