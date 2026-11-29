@@ -1,18 +1,20 @@
-# 📊 Projeto Análise de Vendas
+# 📊 SalesInsight — Análise de Vendas com SQL Server e Power BI
 
-## Objetivo do projeto
+**SalesInsight** é um projeto de análise de dados de vendas que identifica os principais fatores de faturamento por produto, categoria, cidade, vendedor e forma de pagamento.
 
-Este projeto foi desenvolvido com o objetivo de analisar dados de vendas e identificar informações relevantes sobre faturamento, produtos, cidades, vendedores, categorias e formas de pagamento.
+## 🎯 Objetivo
 
-A análise foi realizada utilizando **SQL Server** a partir de uma base de dados em formato CSV, e **Power BI** para criação do dashboard e visualização dos principais indicadores.
+Analisar uma base de vendas com **SQL Server** e transformar os resultados em um **dashboard no Power BI**, respondendo perguntas de negócio como: *quais produtos e categorias mais faturam? Quais cidades e vendedores mais contribuem para o resultado?*
+
+## 📊 Dashboard
+
+![Dashboard SalesInsight](dashboard.png)
 
 ## 🛠️ Tecnologias utilizadas
 
-- SQL Server
-- SQL
-- Power BI
-- CSV
-- Excel
+- SQL Server (consultas e agregações)
+- Power BI (dashboard e visualização de indicadores)
+- Excel e CSV (criação e importação da base)
 
 ## 📂 Arquivos do projeto
 
@@ -26,17 +28,11 @@ A análise foi realizada utilizando **SQL Server** a partir de uma base de dados
 
 ## 🔍 Análises realizadas
 
-Foram realizadas consultas para verificar:
-
-- Total de vendas
-- Faturamento total
-- Faturamento por cidade
-- Faturamento por produto
-- Quantidade vendida por produto
-- Preço médio por produto
+- Total de vendas e faturamento total
+- Faturamento por cidade, produto e categoria
+- Quantidade vendida e preço médio por produto
 - Desempenho dos vendedores
-- Formas de pagamento
-- Faturamento por categoria
+- Formas de pagamento mais utilizadas
 
 ```sql
 -- Exemplo: faturamento por categoria
@@ -51,25 +47,29 @@ ORDER BY Faturamento_Total DESC;
 
 ## 📈 Principais resultados
 
-A base possui **100 vendas**, totalizando **R$ 627.895,40** em faturamento.
+Faturamento total analisado: **R$ 627.895,40**.
 
-| Indicador | Resultado |
-|---|---|
-| Produto com maior faturamento | Notebook — R$ 370.650,00 |
-| Preço médio do Notebook | R$ 3.500,00 |
-| Cidade com maior faturamento | Mossoró — R$ 97.328,40 |
-| Vendedora com maior faturamento | Fernanda — R$ 159.844,30 |
-| Categoria com maior faturamento | Informática — R$ 414.318,00 |
-| Forma de pagamento mais utilizada | Boleto — 28 vendas |
+| Indicador | Resultado | Participação no faturamento |
+|---|---|---|
+| Categoria com maior faturamento | Informática — R$ 414.318,00 | **66%** |
+| Produto com maior faturamento | Notebook — R$ 370.650,00 | **59%** |
+| Vendedora com maior faturamento | Fernanda — R$ 159.844,30 | **25%** |
+| Cidade com maior faturamento | Mossoró — R$ 97.328,40 | **15%** |
+| Forma de pagamento mais utilizada | Boleto — 28 vendas | — |
 
 ## 💡 Insights
 
-A análise demonstra que produtos de maior valor unitário possuem forte impacto no faturamento total. O Notebook, por exemplo, apresentou o maior faturamento mesmo sem possuir uma quantidade de vendas muito superior aos demais produtos.
+- **Alta concentração em um único produto:** o Notebook responde por quase **60% do faturamento**, mesmo sem ter quantidade vendida muito superior aos demais. Isso mostra o forte impacto de produtos de alto valor unitário e também um **risco de dependência** de um só item.
+- **Informática domina o resultado:** a categoria representa **2 de cada 3 reais faturados**.
+- **Desempenho desigual entre vendedores e cidades:** a vendedora com melhor resultado concentra **1/4 do faturamento**, o que indica oportunidade de replicar suas práticas com o restante da equipe.
 
-Também foi possível observar diferenças de desempenho entre vendedores e cidades, permitindo identificar quais regiões, produtos e profissionais apresentaram maior contribuição para o faturamento.
+## 🚀 Próximas evoluções
+
+- Incluir análise temporal (faturamento por mês) para identificar sazonalidade
+- Calcular ticket médio por vendedor e por cidade
+- Publicar o dashboard no Power BI Service para visualização online
 
 ## 👩‍💻 Desenvolvedora
 
 **Amanda Gabrielly**
 Projeto desenvolvido como parte da construção de portfólio na área de Dados.
-
